@@ -13,7 +13,7 @@ Results:
 After the text classification is performed on Amazon users review  by CNN the following results is obtained, where it is shown that after 500 step  the loss is 0.616709  and accuracy is 0.650094
 ![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/CNN.PNG)
 
-Text Classification by Recurrent Neural Network:
+Text Classification by Recurrent Neural Network(RNN):
 
 [text_RNN](https://github.com/moqbulapece/Deep_learning_2017/blob/master/text_RNN.py)
 
@@ -21,3 +21,7 @@ Text Classification by Recurrent Neural Network:
 
 
 [eval_RNN](https://github.com/moqbulapece/Deep_learning_2017/blob/master/eval_RNN.py)
+
+Results:
+After the text classification is performed on Amazon users review  by RNN the following results is obtained, where it is shown that after 500 step  the loss is 0.611396  and accuracy is 0.656763
+![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/RNN.PNG)
