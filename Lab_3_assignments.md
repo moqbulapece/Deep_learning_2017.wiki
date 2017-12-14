@@ -8,4 +8,6 @@
 [lab3_eval.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/lab3_eval.py)
 
 Results:
+
+
 ![https://github.com/moqbulapece/Deep_learning_2017/blob/master/CNN.PNG](CNN)
