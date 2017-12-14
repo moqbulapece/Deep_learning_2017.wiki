@@ -10,5 +10,5 @@ Text Classification by Convolution Neural Network:
 Results:
 
 
-![https://github.com/moqbulapece/Deep_learning_2017/blob/master/CNN.PNG](CNN)
+After the text classification is performed on Amazon users review  by CNN the following results is obtained, where it is shown that after 500 step  the loss is 0.616709  and accuracy is 0.650094
 ![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/CNN.PNG)
