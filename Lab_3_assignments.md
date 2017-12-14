@@ -14,4 +14,8 @@ After the text classification is performed on Amazon users review  by CNN the fo
 ![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/CNN.PNG)
 
 Text Classification by Recurrent Neural Network:
+
 [text_RNN](https://github.com/moqbulapece/Deep_learning_2017/blob/master/text_RNN.py)
+
+
+![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/train_RNN.py)
