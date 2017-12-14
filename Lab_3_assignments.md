@@ -45,9 +45,12 @@ Text Classification by Long Short Term Memory (LSTM):
 [eval_LSTM.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/eval_LSTM.py)
 
 Results:
+
 After the text classification is performed on Amazon users review  by LSTM the following results is obtained, where it is shown that after 500 step  the obtained loss is 0.644541  and accuracy is 0.650678
 
 ![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/LSTM.PNG)
+
+
 
 Conclusion:
 
