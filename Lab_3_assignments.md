@@ -19,3 +19,5 @@ Text Classification by Recurrent Neural Network:
 
 [train_RNN](https://github.com/moqbulapece/Deep_learning_2017/blob/master/train_RNN.py)
 
+
+[eval_RNN](https://github.com/moqbulapece/Deep_learning_2017/blob/master/eval_RNN.py)
