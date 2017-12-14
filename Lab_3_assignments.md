@@ -36,3 +36,12 @@ Text Classification by Long Short Term Memory (LSTM):
 [train_LSTM](https://github.com/moqbulapece/Deep_learning_2017/blob/master/train_LSTM.py)
 
 [eval_LSTM.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/eval_LSTM.py)
+
+Results:
+After the text classification is performed on Amazon users review  by LSTM the following results is obtained, where it is shown that after 500 step  the obtained loss is 0.644541  and accuracy is 0.650678
+
+![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/LSTM.PNG)
+
+Conclusion:
+
+From the above result on the same dataset  it can be said that the Recurrent Neural Network (RNN) model give the highest accuracy and less loss in comparison with CNN and LSTM.
