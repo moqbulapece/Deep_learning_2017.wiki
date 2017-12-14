@@ -5,5 +5,5 @@
 
 [Lab_3_train.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/lab3_train.py)
 
-[lab3_eval](https://github.com/moqbulapece/Deep_learning_2017/blob/master/lab3_eval.py)
+[lab3_eval.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/lab3_eval.py)
 
