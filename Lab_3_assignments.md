@@ -25,3 +25,14 @@ Text Classification by Recurrent Neural Network(RNN):
 Results:
 After the text classification is performed on Amazon users review  by RNN the following results is obtained, where it is shown that after 500 step  the loss is 0.611396  and accuracy is 0.656763
 ![](https://github.com/moqbulapece/Deep_learning_2017/blob/master/RNN.PNG)
+
+
+Text Classification by Long Short Term Memory (LSTM):
+
+
+[text_LSTM.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/text_LSTM.py)
+
+
+[train_LSTM](https://github.com/moqbulapece/Deep_learning_2017/blob/master/train_LSTM.py)
+
+[eval_LSTM.py](https://github.com/moqbulapece/Deep_learning_2017/blob/master/eval_LSTM.py)
